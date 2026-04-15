@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet House</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/616/616408.png">
+</head>
+
+<body class="pt-5 mt-5">
+
+    <nav class="navbar fixed-top navbar-expand-lg bg-dark shadow-sm">
+        <div class="container">
+            <a href="" class="navbar-brand fw-bold text-secondary">
+                <i class="bi bi-house-heart"></i>
+                Pet House
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarnav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarnav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#nossos-servicos">Nossos Serviços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#preco">Preços</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#depoimentos">Depoimentos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white" href="#faleconosco">Fale Conosco</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="py-5 hero">
+        <div class="container border-warning">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-5 text-center">
+                    <h1 class="display-4 fw-bold mb-3 animar">Cuidado e carinho para o seu melhor amigo</h1>
+                    <p class="mb-4 animar">Banho, tosa, veterinário e muito mais — tudo em um só lugar.</p>
+                    <div class="d-flex flex-column justify-content-center gap-3 animar">
+                        <a href="#faleconosco" class="btn btn-outline-info border-info text-dark">Agende agora</a>
+                        <a href="#nossos-servicos" class="btn btn-outline-info border-info text-dark">Ver serviços</a>
+                    </div>
+                </div>
+                <div class="col-lg-7 shadow rounded-4 overflow-hidden">
+                    <img class="img-fluid w-100 h-100 object-fit-cover rounded-4"
+                        src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=900&auto=format&fit=crop"
+                        alt="Cachorro feliz na Pet House">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="nossos-servicos">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <h2 class="animar">Excelência no cuidado animal desde o primeiro dia</h2>
+                <p class="fst-italic animar">Qualidade e dedicação em cada atendimento</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 card-animado border-dark">
+                        <i class="bi bi-droplet fs-2 text-primary mb-3"></i>
+                        <h4>Banho & Tosa</h4>
+                        <p class="text-muted">Hidratação, perfume e acabamento profissional para deixar seu pet impecável.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 card-animado border-dark">
+                        <i class="bi bi-house-door fs-2 text-warning mb-3"></i>
+                        <h4>Hotel Pet</h4>
+                        <p class="text-muted">Ambiente seguro, limpo e cheio de carinho para quando você precisar viajar.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card h-100 p-4 card-animado border-dark">
+                        <i class="bi bi-heart-pulse fs-2 text-primary mb-3"></i>
+                        <h4>Saúde e Bem Estar</h4>
+                        <p class="text-muted">Consultas veterinárias e produtos em uma só loja.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light" id="preco">
+        <div class="container py-5">
+            <div class="text-center mb-4">
+                <h2 class="animar">Conheça Nossos Planos</h2>
+                <p class="text-muted animar">Escolha o plano que melhor se adapta ao seu pet</p>
+            </div>
+
+            <div class="row g-4 justify-content-center">
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 p-4 border-info d-flex flex-column position-relative card-animado">
+                        <h4 class="text-center">Plano Pet Amigo</h4>
+                        <p>Perfeito para começar a cuidar do seu pet com qualidade.</p>
+                        <h5>R$79,90/mês</h5>
+                        <ul class="list-unstyled mb-3">
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Banho simples (1x/mês)</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Acesso à loja com desconto básico</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Agendamento online</li>
+                        </ul>
+                        <ul class="list-unstyled mb-3 d-flex gap-3">
+                            <li><i class="bi bi-credit-card me-1" style="color: #eb001b"></i>Crédito</li>
+                            <li><i class="bi bi-credit-card me-1" style="color: #1a1f71"></i>Débito</li>
+                            <li><i class="bi bi-upc-scan me-1" style="color: #333333"></i>Boleto</li>
+                            <li><i class="bi bi-qr-code me-1" style="color: #32BCAD;"></i>Pix</li>
+                        </ul>
+                        <a href="#faleconosco" class="btn btn-outline-info w-100 mt-auto fst-italic text-dark">
+                            Quero este Plano
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 p-4 border-info d-flex flex-column position-relative card-animado">
+                        <div class="badge-popular">🏅 Mais Popular</div>
+                        <h4 class="text-center mt-2">Plano Pet Plus</h4>
+                        <p>Para quem quer mais cuidado e atenção com o bichinho.</p>
+                        <h5>R$99,90/mês</h5>
+                        <ul class="list-unstyled mb-3">
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Banho e tosa completa (2x/mês)</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Consulta veterinária mensal</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Corte de unhas incluso</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Hidratação do pelo</li>
+                        </ul>
+                        <ul class="list-unstyled mb-3 d-flex gap-3">
+                            <li><i class="bi bi-credit-card me-1" style="color: #eb001b"></i>Crédito</li>
+                            <li><i class="bi bi-credit-card me-1" style="color: #1a1f71"></i>Débito</li>
+                            <li><i class="bi bi-upc-scan me-1" style="color: #333333"></i>Boleto</li>
+                            <li><i class="bi bi-qr-code me-1" style="color: #32BCAD;"></i>Pix</li>
+                        </ul>
+                        <a href="#faleconosco" class="btn btn-outline-info w-100 mt-auto fst-italic text-dark">
+                            Quero este Plano
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <div class="card h-100 p-4 border-info d-flex flex-column card-animado">
+                        <h4 class="text-center">Plano Pet VIP</h4>
+                        <p>O melhor para o seu pet — experiência completa e exclusiva.</p>
+                        <h5>R$189,90/mês</h5>
+                        <ul class="list-unstyled mb-3">
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Banho e tosa completa (4x/mês)</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Consultas veterinárias ilimitadas</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Vacinas inclusas</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Hospedagem para pets (1x/mês)</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Desconto de 20% em produtos</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Atendimento prioritário 24h</li>
+                            <li class="mb-2"><i class="bi bi-check text-primary me-2"></i>Transporte pet incluso</li>
+                        </ul>
+                        <ul class="list-unstyled mb-3 d-flex gap-3">
+                            <li><i class="bi bi-credit-card me-1" style="color: #eb001b"></i>Crédito</li>
+                            <li><i class="bi bi-credit-card me-1" style="color: #1a1f71"></i>Débito</li>
+                            <li><i class="bi bi-upc-scan me-1" style="color: #333333"></i>Boleto</li>
+                            <li><i class="bi bi-qr-code me-1" style="color: #32BCAD;"></i>Pix</li>
+                        </ul>
+                        <a href="#faleconosco" class="btn btn-outline-info w-100 mt-auto fst-italic text-dark">
+                            Quero este Plano
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+        <div class="container">
+            <h3 class="fw-bold text-center mb-2">O que falam nossos clientes</h3>
+            <p class="text-muted text-center mb-5">Quem já confiou no nosso cuidado</p>
+            <div class="row g-4">
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-4 card-animado border-info ">
+                        <div class="d-flex mb-2">
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="text-muted fst-italic">"Minha cachorrinha saiu cheirosa, linda e super feliz! Atendimento incrível."</p>
+                        <div class="d-flex align-items-center mt-auto pt-3 border-top">
+                            <img src="https://i.pravatar.cc/80?img=47" class="img-avatar">
+                            <div class="ms-3">
+                                <h6 class="mb-0">Vanessa</h6>
+                                <small class="text-muted">Cliente há 1 ano</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-4 card-animado border-info">
+                        <div class="d-flex mb-2">
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="text-muted fst-italic">"Melhor petshop da cidade, sem dúvida! Equipe super atenciosa e carinhosa."</p>
+                        <div class="d-flex align-items-center mt-auto pt-3 border-top">
+                            <img src="https://i.pravatar.cc/80?img=5" class="img-avatar">
+                            <div class="ms-3">
+                                <h6 class="mb-0">Maria</h6>
+                                <small class="text-muted">Cliente há 2 anos</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-4 card-animado border-info">
+                        <div class="d-flex mb-2">
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-half text-warning"></i>
+                        </div>
+                        <p class="text-muted fst-italic">"Excelente atendimento e estrutura impecável. Meu gato voltou relaxado!"</p>
+                        <div class="d-flex align-items-center mt-auto pt-3 border-top">
+                            <img src="https://i.pravatar.cc/80?img=12" class="img-avatar">
+                            <div class="ms-3">
+                                <h6 class="mb-0">João</h6>
+                                <small class="text-muted">Cliente há 6 meses</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 p-4 card-animado border-info">
+                        <div class="d-flex mb-2">
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning me-1"></i>
+                            <i class="bi bi-star-fill text-warning"></i>
+                        </div>
+                        <p class="text-muted fst-italic">"Recomendo muito! Plano VIP vale cada centavo. Meu pet é tratado como rei."</p>
+                        <div class="d-flex align-items-center mt-auto pt-3 border-top">
+                            <img src="https://i.pravatar.cc/80?img=15" class="img-avatar">
+                            <div class="ms-3">
+                                <h6 class="mb-0">Marcos</h6>
+                                <small class="text-muted">Cliente há 3 anos</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-light py-5" id="faleconosco">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6">
+                    <div class="card shadow-sm border-info">
+                        <div class="card-body p-4 p-md-5">
+                            <h2 class="fw-bold mb-3 text-center">Fale Conosco</h2>
+                            <p class="text-muted text-center">Seu pet merece o melhor, e nós estamos prontos para atender você!</p>
+
+                            <form id="formContato" novalidate>
+                                <div class="row">
+                                    <div class="col-7 mb-3">
+                                        <label class="form-label">Nome Completo</label>
+                                        <input class="form-control" id="nome" required placeholder="Ex: Ana Silva">
+                                        <div class="invalid-feedback">Por favor, informe seu nome.</div>
+                                    </div>
+                                    <div class="col-5 mb-3">
+                                        <label class="form-label">Telefone/WhatsApp</label>
+                                        <input class="form-control" id="telefone" required placeholder="(11) 99999-9999">
+                                        <div class="invalid-feedback">Informe seu telefone.</div>
+                                    </div>
+                                </div>
+
+                                <div class="row">
+                                    <div class="col-7 mb-3">
+                                        <label class="form-label">E-mail</label>
+                                        <input class="form-control" id="email" type="email" required placeholder="seu@email.com">
+                                        <div class="invalid-feedback">Informe um e-mail válido.</div>
+                                    </div>
+                                    <div class="col-5 mb-3">
+                                        <label class="form-label">Tipo de Animal</label>
+                                        <select class="form-select" id="animal" required>
+                                            <option value="" disabled selected>Selecione</option>
+                                            <option>Cachorro</option>
+                                            <option>Gato</option>
+                                            <option>Coelho</option>
+                                            <option>Pássaro</option>
+                                            <option>Peixe</option>
+                                            <option>Réptil</option>
+                                            <option>Outro</option>
+                                        </select>
+                                        <div class="invalid-feedback">Selecione o tipo de animal.</div>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Nome do Pet</label>
+                                    <input class="form-control" id="nomePet" required placeholder="Ex: Bolinha">
+                                    <div class="invalid-feedback">Informe o nome do seu pet.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label">Plano de interesse / Mensagem</label>
+                                    <textarea class="form-control" id="mensagem" rows="3" required placeholder="Ex: Tenho interesse no Plano Pet Plus..."></textarea>
+                                    <div class="invalid-feedback">Escreva sua mensagem.</div>
+                                </div>
+
+                                <button type="submit" class="btn btn-dark w-100" id="btnEnviar">Enviar</button>
+
+                                <div id="feedbackSucesso" class="alert alert-success mt-3 d-none" role="alert">
+                                    <i class="bi bi-check-circle me-2"></i>Mensagem enviada com sucesso! Entraremos em contato em breve. 🐾
+                                </div>
+                                <div id="feedbackErro" class="alert alert-danger mt-3 d-none" role="alert">
+                                    <i class="bi bi-exclamation-circle me-2"></i>Por favor, preencha todos os campos corretamente.
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-light py-4">
+        <div class="container">
+            <a href="#" class="text-light">Política de Privacidade</a>
+            <span class="mx-2"><a href="#" class="text-light">Termos de Uso</a></span>
+            <p class="mb-0 mt-1">© 2026 Pet House</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/555499999999" class="whatsapp-btn" target="_blank">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <button id="voltarTopo">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
